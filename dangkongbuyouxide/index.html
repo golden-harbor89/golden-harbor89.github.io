@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>恐怖游戏的boss被迫被c_恐怖游戏BOSS设定解析_恐怖游戏怪物图鉴</title>
+<meta name="description" content="恐怖游戏的boss被迫被c主题站，聚焦恐怖游戏BOSS设定、怪物行为与追逐机制解析，收录经典怪物图鉴、玩家点评与难度排行，助你从容应对恐惧。">
+<meta name="keywords" content="恐怖游戏的boss被迫被c,恐怖游戏BOSS,恐怖游戏怪物,恐怖游戏图鉴">
+<meta name="author" content="恐怖游戏的boss被迫被c">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="恐怖游戏的boss被迫被c_恐怖游戏BOSS设定解析_恐怖游戏怪物图鉴">
+<meta property="og:description" content="聚焦恐怖游戏BOSS设定、怪物行为与追逐机制解析，收录经典怪物图鉴、玩家点评与难度排行。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "恐怖游戏的boss被迫被c",
+  "url": "https://example.com/",
+  "description": "恐怖游戏BOSS设定解析与怪物图鉴，收录经典怪物、追逐机制、难度排行。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "恐怖游戏的boss被迫被c",
+    "description": "恐怖游戏BOSS研究与玩家点评站点"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6b2f5c;
+  --brand-2:#a13d63;
+  --brand-3:#c96a7e;
+  --accent:#e8b04b;
+  --ink:#1c1620;
+  --ink-2:#3c3340;
+  --muted:#6a6273;
+  --bg:#f6f3f7;
+  --card:#ffffff;
+  --line:#e3dce8;
+  --shadow:0 8px 26px rgba(30,18,38,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* skip link */
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,243,247,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1rem,1.4vw + .6rem,1.28rem);
+  color:var(--brand);letter-spacing:.01em;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(107,47,92,.35);
+}
+nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.93rem;transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#eae1ef;color:var(--brand)}
+nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  width:44px;height:40px;border-radius:12px;cursor:pointer;font-size:1.1rem;
+  align-items:center;justify-content:center;
+}
+.burger:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;
+  padding:clamp(2.2rem,5vw,4.5rem) 0 clamp(2rem,4vw,3.5rem);
+  overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(161,61,99,.16),transparent 65%),
+    radial-gradient(700px 380px at 88% 18%,rgba(232,176,75,.14),transparent 62%),
+    linear-gradient(180deg,#f6f3f7 0%,#efe8f2 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(0deg,rgba(28,22,32,.035) 0 1px,transparent 1px 4px);
+  opacity:.7;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--brand-2);
+  background:#fff;border:1px solid var(--line);padding:.35rem .85rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.72)}}
+h1{font-size:clamp(1.75rem,3.6vw,3rem);letter-spacing:-.01em}
+h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(232,176,75,.55) 62%);
+  padding:0 .06em;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.2vw + .7rem,1.14rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(107,47,92,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(107,47,92,.38)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:#f3ecf6;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:calc(var(--radius) + 6px);
+  box-shadow:0 22px 48px rgba(35,20,44,.26);
+  border:1px solid rgba(255,255,255,.7);
+}
+.float-tag{
+  position:absolute;background:#fff;border-radius:14px;padding:.55rem .9rem;
+  box-shadow:var(--shadow);font-size:.8rem;font-weight:700;color:var(--brand);
+  border:1px solid var(--line);animation:float 6s ease-in-out infinite;
+}
+.float-tag.t1{top:-14px;left:-10px}
+.float-tag.t2{bottom:-16px;right:-8px;animation-delay:1.6s;color:var(--brand-2)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* stats bar */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:clamp(1rem,2.5vw,1.6rem);margin-top:clamp(-2rem,-2vw,-1rem);position:relative;z-index:5;
+  border:1px solid var(--line);
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:62ch;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,2.4vw,2.05rem)}
+.section-head p{color:var(--muted);margin:0}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem .6rem;
+  box-shadow:var(--shadow);
+}
+.search-field{position:relative;flex:1 1 220px;min-width:180px}
+.search-field input{
+  width:100%;border:none;background:#f4eff7;border-radius:999px;padding:.6rem 1rem .6rem 2.3rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.search-field input:focus{outline:2px solid var(--brand-3);outline-offset:1px}
+.search-field::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.65}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;white-space:nowrap;
+}
+.chip:hover{background:#f3ecf6;color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 4px 12px rgba(107,47,92,.28)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.filter-count{font-size:.82rem;color:var(--muted);margin-left:auto;padding-right:.6rem}
+
+/* boss cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 16px rgba(30,18,38,.06);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 36px rgba(35,20,44,.16);border-color:var(--brand-3)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#2a1e33}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.07)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,22,32,.78);color:#fff;
+  font-size:.7rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;letter-spacing:.04em;
+  backdrop-filter:blur(4px);
+}
+.card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;margin:0}
+.card .meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card .actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.34rem .78rem;border-radius:999px;font-size:.8rem;font-weight:600;
+  cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.mini-btn:hover{background:#f3ecf6;color:var(--brand);border-color:var(--brand-3)}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mini-btn.active{background:#fdeae3;border-color:var(--brand-3);color:var(--brand-2)}
+.mini-btn.liked{background:#fde9ee;color:#c02a53;border-color:#f0b8c8}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* two column feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.feature-list .num{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#f0e6f4;color:var(--brand);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* ranking table */
+.rank-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;counter-reset:rk}
+.rank-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.rank-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-item .rk{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;
+  background:#f0e6f4;color:var(--brand);font-size:.9rem;
+}
+.rank-item:nth-child(1) .rk{background:linear-gradient(135deg,#e8b04b,#d08a1c);color:#fff}
+.rank-item:nth-child(2) .rk{background:linear-gradient(135deg,#b8b6c4,#8e8ba3);color:#fff}
+.rank-item:nth-child(3) .rk{background:linear-gradient(135deg,#d49c72,#b5764a);color:#fff}
+.rank-item .t{font-weight:700;font-size:.98rem}
+.rank-item .d{font-size:.83rem;color:var(--muted)}
+.bars{display:flex;gap:3px}
+.bars i{width:6px;height:14px;border-radius:2px;background:#e3dce8;display:block}
+.bars i.on{background:linear-gradient(180deg,var(--brand-2),var(--brand))}
+
+/* quote band */
+.band{
+  background:linear-gradient(135deg,#2b1b33,#40203a 55%,#5b2a44);
+  color:#f4eef7;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden;
+}
+.band::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,176,75,.32),transparent 70%);
+}
+.band q{font-size:clamp(1.05rem,1.6vw + .6rem,1.5rem);font-weight:700;display:block;quotes:"“" "”";line-height:1.6}
+.band .who{margin-top:1rem;font-size:.86rem;color:#d9c6e4}
+.band-actions{margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.band .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3);backdrop-filter:blur(6px)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 1rem;font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq .ans{padding:0 1rem 1rem;color:var(--ink-2);font-size:.92rem}
+.faq summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:10px}
+
+/* subscribe / form */
+.subscribe{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.subscribe h3{margin:0 0 .3rem;font-size:1.15rem}
+.subscribe p{margin:0;color:var(--muted);font-size:.9rem}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  border:1px solid var(--line);border-radius:999px;padding:.7rem 1.1rem;font-family:inherit;
+  font-size:.9rem;min-width:200px;background:#faf7fc;color:var(--ink);
+}
+.subscribe input:focus{outline:2px solid var(--brand-3);outline-offset:1px;border-color:var(--brand-3)}
+.form-msg{font-size:.82rem;color:var(--brand-2);font-weight:600;margin-top:.5rem}
+
+/* comments */
+.comments{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,1.9rem);box-shadow:var(--shadow)}
+.comment-item{display:flex;gap:.9rem;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.comment-item:last-child{border-bottom:none}
+.avatar{
+  flex:0 0 auto;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:.86rem;background:linear-gradient(135deg,var(--brand),var(--brand-3));
+}
+.comment-item .cname{font-weight:700;font-size:.92rem}
+.comment-item .ctime{font-size:.76rem;color:var(--muted);margin-left:.5rem;font-weight:400}
+.comment-item p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.more-btn{margin-top:1rem}
+
+/* footer */
+footer.site{
+  background:#211522;color:#cfc2d6;padding:clamp(2.2rem,4vw,3.4rem) 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.11)}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.86rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .f-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+footer .f-logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(140deg,var(--brand-3),var(--accent));display:grid;place-items:center;color:#211522;font-size:.82rem}
+footer .desc{font-size:.86rem;line-height:1.8;max-width:38ch}
+.copyright{text-align:center;font-size:.8rem;color:#9c8fa6;padding-top:1.2rem}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#211522;color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,12,26,.62);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1.2rem;z-index:150;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative;
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0}
+.modal .close{
+  position:absolute;top:.8rem;right:.9rem;border:none;background:#f2ecf6;color:var(--brand);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal .close:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;
+  font-family:inherit;font-size:.9rem;margin-bottom:.9rem;background:#faf7fc;color:var(--ink);
+}
+.modal textarea:focus,.modal input:focus{outline:2px solid var(--brand-3);outline-offset:1px}
+
+#toTop{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(107,47,92,.4);opacity:0;pointer-events:none;
+  transform:translateY(12px);transition:opacity .25s,transform .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;max-width:560px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(35,20,44,.14);
+    padding:.6rem 4vw .9rem;display:none;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.15rem}
+  nav a{padding:.65rem .9rem;border-radius:10px}
+  .filter-bar{border-radius:var(--radius);padding:.7rem}
+  .rank-item{grid-template-columns:auto 1fr;gap:.7rem}
+  .rank-item .bars{grid-column:1/-1}
+  .footer-grid{grid-template-columns:1fr}
+  .float-tag{display:none}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="恐怖游戏的boss被迫被c 首页">
+      <span class="mark" aria-hidden="true">恐</span>
+      <span>恐怖游戏的boss被迫被c</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#archive">怪物档案</a></li>
+        <li><a href="#mechanics">追逐机制</a></li>
+        <li><a href="#rank">难度排行</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#comments">玩家点评</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span>怪物设定研究 · 持续更新</span>
+          <h1>当<span class="hl">恐怖游戏的boss被迫被c</span>，恐惧才真正开始成形</h1>
+          <p class="lead">在恐怖游戏中，BOSS 的压迫感从来不只是体型与血条。它们的出场节奏、追击逻辑、听觉范围与相位切换，共同决定了玩家心跳的频率。本篇从怪物档案、追逐机制、难度排行三个维度，拆解那些让人记忆深刻的恐怖游戏怪物设计。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#archive">进入怪物档案</a>
+            <a class="btn btn-ghost" href="#rank">查看难度排行</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=900&q=70" alt="昏暗走廊中潜伏的恐怖游戏怪物轮廓" width="900" height="600" loading="eager" decoding="async">
+          <span class="float-tag t1">听觉范围 +30%</span>
+          <span class="float-tag t2">第二阶段：破门</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="region" aria-label="站点数据概览">
+      <div class="stat"><b>268</b><span>收录怪物条目</span></div>
+      <div class="stat"><b>42</b><span>经典恐怖游戏系列</span></div>
+      <div class="stat"><b>1.9k</b><span>玩家机制点评</span></div>
+      <div class="stat"><b>每周</b><span>档案与排行更新</span></div>
+    </div>
+  </div>
+
+  <section id="archive">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Bestiary / 档案</span>
+        <h2>恐怖游戏怪物档案：谁是真正的压迫感来源</h2>
+        <p>恐怖游戏中的怪物按行为模式大致可分为四类：狩猎型、寄生型、区域封锁型与叙事伪装型。它们对应的玩家体验截然不同，也决定了逃生路线的选择逻辑。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="档案筛选">
+        <div class="search-field">
+          <label class="visually-hidden" for="bossSearch">搜索怪物名称或特征</label>
+          <input id="bossSearch" type="search" placeholder="搜索怪物名称、行为特征…" autocomplete="off">
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="hunter" aria-pressed="false">狩猎型</button>
+        <button class="chip" data-filter="parasite" aria-pressed="false">寄生型</button>
+        <button class="chip" data-filter="lock" aria-pressed="false">封锁型</button>
+        <button class="chip" data-filter="mask" aria-pressed="false">伪装型</button>
+        <span class="filter-count" id="filterCount" aria-live="polite"></span>
+      </div>
+
+      <div class="grid" id="bossGrid">
+        <article class="card" data-type="hunter">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?auto=format&fit=crop&w=640&q=70" alt="恐怖游戏狩猎型怪物在走廊尽头的剪影" loading="lazy" width="640" height="400">
+            <span class="tag">狩猎型</span>
+          </div>
+          <div class="body">
+            <h3>长廊猎手</h3>
+            <div class="meta"><span>感知：视觉 + 声音</span><span>速度：中等</span></div>
+            <p>典型的狩猎型恐怖游戏BOSS，采用路径点巡逻机制，听见脚步声后进入加速状态。玩家需借助掩体切断视线，再绕行完成开关交互。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <b class="like-num">128</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy-btn"><span aria-hidden="true">🔗</span> 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="parasite">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=640&q=70" alt="寄生型恐怖游戏怪物附着在墙面上的画面" loading="lazy" width="640" height="400">
+            <span class="tag">寄生型</span>
+          </div>
+          <div class="body">
+            <h3>附着体·巢穴核心</h3>
+            <div class="meta"><span>感知：热源</span><span>速度：低</span></div>
+            <p>寄生型恐怖游戏BOSS不主动追击，而是通过扩张巢穴封锁走位。清除巢穴节点可降低其再生速度，是典型的资源消耗战设计。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <b class="like-num">96</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy-btn"><span aria-hidden="true">🔗</span> 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="lock">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=70" alt="封锁型恐怖游戏怪物守在出口闸门前" loading="lazy" width="640" height="400">
+            <span class="tag">封锁型</span>
+          </div>
+          <div class="body">
+            <h3>闸门守望者</h3>
+            <div class="meta"><span>感知：区域判定</span><span>速度：高</span></div>
+            <p>封锁型恐怖游戏BOSS负责关闭逃生通道。它不会满图巡逻，但一旦玩家进入判定区便立即封锁，考验玩家对地图与时间窗口的记忆。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <b class="like-num">74</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy-btn"><span aria-hidden="true">🔗</span> 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="mask">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478719059408-592965723cbc?auto=format&fit=crop&w=640&q=70" alt="伪装型恐怖游戏怪物以人形出现的场景" loading="lazy" width="640" height="400">
+            <span class="tag">伪装型</span>
+          </div>
+          <div class="body">
+            <h3>伪面者</h3>
+            <div class="meta"><span>感知：叙事触发</span><span>速度：低</span></div>
+            <p>伪装型恐怖游戏BOSS以NPC形态接近玩家，触发剧情后才会显形。它的恐怖感来自信任被推翻，而非单纯的速度与数值压制。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <b class="like-num">112</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy-btn"><span aria-hidden="true">🔗</span> 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="hunter">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516541196182-6bdb0516ed27?auto=format&fit=crop&w=640&q=70" alt="狩猎型恐怖游戏怪物手持器具的昏暗身影" loading="lazy" width="640" height="400">
+            <span class="tag">狩猎型</span>
+          </div>
+          <div class="body">
+            <h3>提灯巡夜者</h3>
+            <div class="meta"><span>感知：光源</span><span>速度：中高</span></div>
+            <p>这类恐怖游戏BOSS会被玩家手中的光源吸引。关灯换取隐蔽、开灯换取视野，构成一对经典的策略矛盾，也是许多恐怖游戏的暗线核心。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <b class="like-num">143</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy-btn"><span aria-hidden="true">🔗</span> 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="parasite">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=640&q=70" alt="寄生型恐怖游戏怪物在幽暗水域扩散的形态" loading="lazy" width="640" height="400">
+            <span class="tag">寄生型</span>
+          </div>
+          <div class="body">
+            <h3>水域孢子群</h3>
+            <div class="meta"><span>感知：震动</span><span>速度：不定</span></div>
+            <p>依赖水域与积尘扩散的恐怖游戏BOSS，靠近时会降低角色移动速度。处理方式是提前清理水面浮物，避免被动进入减速区域。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <b class="like-num">58</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy-btn"><span aria-hidden="true">🔗</span> 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-note" id="emptyNote" hidden>没有匹配的怪物条目，请更换关键词或切换分类标签。</div>
+    </div>
+  </section>
+
+  <section id="mechanics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Mechanics / 机制</span>
+        <h2>追逐机制拆解：恐怖游戏BOSS如何一步步逼近</h2>
+        <p>一个让人紧张的恐怖游戏BOSS，靠的往往是"看得见却逃不掉"的规则设计，而不是单纯的数值碾压。以下四点，是多数恐怖游戏怪物共用的压迫结构。</p>
+      </div>
+
+      <div class="feature">
+        <div>
+          <img src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=900&q=70" alt="玩家在恐怖游戏场景中沿着走廊奔跑躲避BOSS" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <h3>一、节奏控制：距离感就是恐惧感</h3>
+          <p>优秀的恐怖游戏怪物会刻意维持一个"几乎能听到呼吸"的距离。它们不会立刻追上玩家，而是以略低于玩家的速度持续压迫，让心跳与音乐节奏同步。当玩家失误时，速度才会突然飙升，这一瞬间的落差正是恐怖游戏BOSS最有效的惊吓点。</p>
+          <ul class="feature-list">
+            <li><span class="num">1</span><span>听觉范围与脚步音量的联动，决定玩家是否愿意冒险奔跑。</span></li>
+            <li><span class="num">2</span><span>安全屋作为节奏断点，允许玩家短暂喘息并重新规划路线。</span></li>
+            <li><span class="num">3</span><span>灯光与视野衰减，制造"看不见但知道它在"的心理压力。</span></li>
+            <li><span class="num">4</span><span>存档点前的必经走廊，通常被设计成恐怖游戏BOSS的伏击舞台。</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="band" style="margin-top:2.6rem">
+        <q>最可怕的恐怖游戏BOSS，从来不在血条尽头，而在你回头的那一瞬。</q>
+        <div class="who">—— 怪物档案组 · 2026 年度整理</div>
+        <div class="band-actions">
+          <button class="btn btn-ghost" id="shareBtn">分享这段判断</button>
+          <button class="btn btn-ghost" id="reportBtn">反馈一条遗漏怪物</button>
+        </div>
+      </div>
+
+      <div class="feature" style="margin-top:2.6rem;direction:rtl">
+        <div style="direction:ltr">
+          <img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=900&q=70" alt="恐怖游戏中的锁闭门与机关解谜场景" loading="lazy" width="900" height="600">
+        </div>
+        <div style="direction:ltr">
+          <h3>二、相位切换：让战斗永远猜不到下一步</h3>
+          <p>许多恐怖游戏BOSS在血量阈值处切换行为模式，从巡逻转为强行破门，或从单体作战转为召唤巢穴。相位切换的意义在于打断玩家已经记熟的"安全循环"，迫使他们在紧张中重新观察环境、重新计算道具消耗。对玩家而言，真正难的不是躲，而是判断"现在是不是该换路线"。</p>
+          <p>在关卡设计中，恐怖游戏怪物的相位通常与线索、道具与地图构造绑定：破门阶段需要临时掩体，召唤阶段需要优先处理节点，减速阶段则要利用高处与窄道。理解这些对应关系，比盲目提高反应速度更有用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Ranking / 排行</span>
+        <h2>恐怖游戏BOSS难度排行：压迫感与容错率对照</h2>
+        <p>以下排行综合了追逐速度、感知范围、容错窗口与玩家反馈四项，仅作为恐怖游戏怪物设计参考，不代表任何单一作品的整体评价。</p>
+      </div>
+
+      <ul class="rank-list">
+        <li class="rank-item">
+          <span class="rk">01</span>
+          <span>
+            <span class="t">提灯巡夜者</span>
+            <span class="d">光源吸引 · 中高速度 · 容错窗口极短</span>
+          </span>
+          <span class="bars" aria-label="难度 5 级中的 5 级"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+        </li>
+        <li class="rank-item">
+          <span class="rk">02</span>
+          <span>
+            <span class="t">长廊猎手</span>
+            <span class="d">声音判定 · 中速 · 需要掩体路线记忆</span>
+          </span>
+          <span class="bars" aria-label="难度 5 级中的 4 级"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>
+        </li>
+        <li class="rank-item">
+          <span class="rk">03</span>
+          <span>
+            <span class="t">伪面者</span>
+            <span class="d">叙事触发 · 低速 · 心理压迫强于追击</span>
+          </span>
+          <span class="bars" aria-label="难度 5 级中的 4 级"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>
+        </li>
+        <li class="rank-item">
+          <span class="rk">04</span>
+          <span>
+            <span class="t">闸门守望者</span>
+            <span class="d">区域封锁 · 高速 · 判定清晰但时间紧</span>
+          </span>
+          <span class="bars" aria-label="难度 5 级中的 3 级"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+        </li>
+        <li class="rank-item">
+          <span class="rk">05</span>
+          <span>
+            <span class="t">水域孢子群</span>
+            <span class="d">减速压制 · 速度不定 · 依赖地形清理</span>
+          </span>
+          <span class="bars" aria-label="难度 5 级中的 3 级"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+        </li>
+      </ul>
+
+      <p style="margin-top:1.6rem;color:var(--muted);font-size:.9rem">排行的意义不在名次本身，而在于理解恐怖游戏怪物的压迫来源：能被观察和记忆的恐惧，才有可能被化解。这也是我们持续更新怪物档案与机制解析的原因。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ / 问答</span>
+        <h2>常见问答：关于恐怖游戏BOSS与怪物设计</h2>
+        <p>整理玩家常问的问题，帮助快速理解恐怖游戏怪物的行为规则与应对思路。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>恐怖游戏中的BOSS为什么总是先出现声音，再出现本体？</summary>
+          <div class="ans">声音是恐惧的预告。恐怖游戏怪物通常先以脚步、喘息或环境异响建立预期，再以本体出场完成惊吓。这种"先闻其声"的设计让玩家提前紧张，也给予合理的躲避窗口，是恐怖游戏节奏控制的核心手法之一。</div>
+        </details>
+        <details>
+          <summary>面对狩猎型恐怖游戏BOSS，跑还是躲更安全？</summary>
+          <div class="ans">取决于感知类型。以声音为判定的怪物，持续奔跑反而会持续暴露位置，建议压低脚步、借助掩体切断视线；以光源为判定的怪物，则要权衡熄灯隐蔽与视野缺失的代价。先确认恐怖游戏BOSS的感知规则，再决定行动方式。</div>
+        </details>
+        <details>
+          <summary>难度排行里的等级是怎么评定的？</summary>
+          <div class="ans">主要参考追逐速度、感知范围、容错窗口三项客观机制，并结合大量玩家点评做综合修正。排行用于理解恐怖游戏怪物的设计强度与应对难度，不涉及具体作品的优劣评判。</div>
+        </details>
+        <details>
+          <summary>遇到相位切换的恐怖游戏BOSS，有什么通用原则？</summary>
+          <div class="ans">通用原则是"先观察、再分配"。相位切换意味着原有安全循环失效，此时应优先确认新的判定规则、找出临时掩体或路线分支，并重新计算道具消耗。许多恐怖游戏怪物在切换阶段会短暂停顿，这正是玩家重新读取环境的窗口。</div>
+        </details>
+        <details>
+          <summary>如何向站点补充自己遇到的恐怖游戏怪物？</summary>
+          <div class="ans">可以使用页面中的反馈入口提交怪物名称、行为特征与应对方式。收录标准是有明确的行为判定规则与可复现的应对逻辑，这也是恐怖游戏BOSS研究能持续积累的基础。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Reviews / 点评</span>
+        <h2>玩家点评：那些让人手心出汗的瞬间</h2>
+        <p>来自怪物业余研究者的实战记录与机制点评，持续更新。</p>
+      </div>
+
+      <div class="comments">
+        <div class="comment-item">
+          <span class="avatar" aria-hidden="true">夜</span>
+          <div>
+            <div class="cname">夜行者<span class="ctime">2026-11-28</span></div>
+            <p>提灯巡夜者真的很难缠，关了灯确实能甩掉一段，但视野太差，好几次撞到墙角。后来发现可以提前记住走廊拐点，靠声音摸黑走，恐怖游戏BOSS带来的紧张感一下子就上来了。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <span class="avatar" aria-hidden="true">雾</span>
+          <div>
+            <div class="cname">雾中行<span class="ctime">2026-11-21</span></div>
+            <p>伪面者的设计让我印象最深，前面一直以为是普通NPC在引导，直到剧情翻脸。恐怖游戏怪物真正可怕的地方，就是它在你熟悉的规则里动了手。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <span class="avatar" aria-hidden="true">灯</span>
+          <div>
+            <div class="cname">灯下客<span class="ctime">2026-11-15</span></div>
+            <p>水域孢子群的减速区域太影响走位了，后来养成习惯先清浮物再推进，节奏稳了很多。恐怖游戏BOSS的机制一旦读懂，恐惧就会变成计算。</p>
+          </div>
+        </div>
+        <div class="comment-item more-comment" hidden>
+          <span class="avatar" aria-hidden="true">尘</span>
+          <div>
+            <div class="cname">尘埃落<span class="ctime">2026-11-09</span></div>
+            <p>闸门守望者的判定区很清晰，但时间窗太短。建议提前在脑子里过一遍路线，别在门口犹豫，恐怖游戏怪物最擅长趁你思考的时候关门。</p>
+          </div>
+        </div>
+        <div class="comment-item more-comment" hidden>
+          <span class="avatar" aria-hidden="true">回</span>
+          <div>
+            <div class="cname">回头见<span class="ctime">2026-11-02</span></div>
+            <p>这站把恐怖游戏BOSS的感知规则整理得很清楚，比单纯记路线有用。理解机制之后，追逐环节反而没那么慌了。</p>
+          </div>
+        </div>
+        <button class="btn btn-ghost more-btn" id="moreComments" aria-expanded="false">展开更多点评</button>
+      </div>
+
+      <div class="subscribe" style="margin-top:2rem">
+        <div>
+          <h3>订阅怪物档案更新</h3>
+          <p>新收录的恐怖游戏BOSS与机制解析，会在每周更新时统一推送。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label class="visually-hidden" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="your@email.com" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+      <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-logo"><span class="mark" aria-hidden="true">恐</span><span>恐怖游戏的boss被迫被c</span></div>
+        <p class="desc">专注恐怖游戏BOSS设定、怪物行为机制与玩家点评的中文资料站。记录每一次心跳，也拆解每一次心跳背后的规则。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#archive">怪物档案</a></li>
+          <li><a href="#mechanics">追逐机制</a></li>
+          <li><a href="#rank">难度排行</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门归档</h4>
+        <ul>
+          <li><a href="#archive">狩猎型恐怖游戏BOSS</a></li>
+          <li><a href="#archive">寄生型恐怖游戏怪物</a></li>
+          <li><a href="#archive">封锁型恐怖游戏BOSS</a></li>
+          <li><a href="#archive">伪装型恐怖游戏怪物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#comments">玩家点评</a></li>
+          <li><a href="#faq">投稿与反馈</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 恐怖游戏的boss被迫被c · 恐怖游戏BOSS资料整理与玩家交流</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">反馈一条遗漏怪物</h3>
+    <p style="font-size:.9rem;color:var(--muted);margin-top:-.4rem">描述怪物名称、行为特征与应对方式，我们会整理后收入怪物档案。</p>
+    <form id="reportForm" novalidate>
+      <label class="visually-hidden" for="rName">怪物名称</label>
+      <input id="rName" type="text" placeholder="怪物名称，例如：提灯巡夜者" required>
+      <label class="visually-hidden" for="rDesc">行为特征</label>
+      <textarea id="rDesc" rows="4" placeholder="它的感知方式、追逐逻辑或相位变化…" required></textarea>
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+        burger.setAttribute('aria-label','展开导航菜单');
+      }
+      nav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var grid = document.getElementById('bossGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('bossSearch');
+  var countEl = document.getElementById('filterCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = (activeFilter === 'all') || (card.dataset.type === activeFilter);
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = typeOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    countEl.textContent = '显示 ' + shown + ' / ' + cards.length + ' 条';
+    emptyNote.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var num = btn.querySelector('.like-num');
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = on ? v + 1 : v - 1;
+      return;
+    }
+    if(btn.classList.contains('fav-btn')){
+      var fav = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      btn.innerHTML = (fav ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏');
+      showToast(fav ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    if(btn.classList.contains('copy-btn')){
+      var card = btn.closest('.card');
+      var name = card ? card.querySelector('h3').textContent : '怪物档案';
+      var link = location.origin + location.pathname + '#archive';
+      var done = function(){ showToast('已复制「' + name + '」的页面链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta); done();
+      }
+    }
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('.more-comment');
+    var expand = moreBtn.getAttribute('aria-expanded') !== 'true';
+    hidden.forEach(function(el){ el.hidden = !expand; });
+    moreBtn.setAttribute('aria-expanded', expand ? 'true' : 'false');
+    moreBtn.textContent = expand ? '收起点评' : '展开更多点评';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 弹窗：反馈 ---------- */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('rName').focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('reportBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('rName').value.trim();
+    var d = document.getElementById('rDesc').value.trim();
+    if(!n || !d){ showToast('请填写怪物名称与行为特征'); return; }
+    closeModal();
+    showToast('反馈已提交，感谢补充怪物档案');
+    this.reset();
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.origin + location.pathname;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制，去分享吧'); }, function(){ showToast('请手动复制浏览器地址栏链接'); });
+    } else {
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('subMsg');
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      msg.textContent = '请输入有效的邮箱地址，用于接收怪物档案更新。';
+      msg.style.color = '#c02a53';
+      return;
+    }
+    msg.textContent = '订阅成功，下一期恐怖游戏BOSS档案将发送至 ' + email + '。';
+    msg.style.color = '';
+    this.reset();
+  });
+
+  /* ---------- 滚动高亮导航 ---------- */
+  var sections = ['top','archive','mechanics','rank','faq','comments'];
+  var navLinks = {};
+  nav.querySelectorAll('a').forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    navLinks[id] = a;
+  });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          Object.keys(navLinks).forEach(function(k){ navLinks[k].removeAttribute('aria-current'); });
+          if(navLinks[en.target.id]) navLinks[en.target.id].setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
